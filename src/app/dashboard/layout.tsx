@@ -1,3 +1,4 @@
+
 import { cookies } from "next/headers";
 import type { ReactNode } from "react";
 import { SidebarInset, SidebarProvider } from "@/components/ui/sidebar";
@@ -13,11 +14,20 @@ export default async function DashboardLayout({
   const defaultOpen = cookieStore.get("sidebar_state")?.value !== "false";
 
   return (
-    <SidebarProvider defaultOpen={defaultOpen} className="flex p-2">
+    <SidebarProvider
+      defaultOpen={defaultOpen}
+      className="h-svh overflow-hidden p-2.5"
+    >
       <AppSidebar />
-      <SidebarInset className="bg-panel text-panel-foreground rounded-md">
-        <Navbar />
-        <main className="flex-1 py-0 px-4">{children}</main>
+
+      <SidebarInset className="h-full min-h-0 overflow-y-auto scroll-smooth scrollbar-gutter-stable rounded-md bg-panel text-panel-foreground">
+        <div className="sticky top-0 z-50 bg-panel">
+          <Navbar />
+        </div>
+
+        <main className="px-4 py-0">
+          {children}
+        </main>
       </SidebarInset>
     </SidebarProvider>
   );

@@ -1,36 +1,46 @@
-This is a [Next.js](https://nextjs.org) project bootstrapped with [`create-next-app`](https://nextjs.org/docs/app/api-reference/cli/create-next-app).
+# shadcn-dashboard-ui
 
-## Getting Started
+A dummy project built while studying the shadcn/ui documentation. The goal was to learn how shadcn components work by putting together a simple dashboard page, not to ship a production app.
 
-First, run the development server:
+## Stack
+
+- Next.js 16 (App Router)
+- TypeScript
+- Tailwind CSS 4
+- shadcn/ui components
+- Recharts for charts
+- TanStack Table for the user table
+- Biome for linting and formatting
+
+## Running the project
 
 ```bash
-npm run dev
-# or
-yarn dev
-# or
-pnpm dev
-# or
+bun install
 bun dev
 ```
 
-Open [http://localhost:3000](http://localhost:3000) with your browser to see the result.
+Open http://localhost:3000. The home page links to the dashboard at `/dashboard`.
 
-You can start editing the page by modifying `app/page.tsx`. The page auto-updates as you edit the file.
+Other scripts:
 
-This project uses [`next/font`](https://nextjs.org/docs/app/building-your-application/optimizing/fonts) to automatically optimize and load [Geist](https://vercel.com/font), a new font family for Vercel.
+```bash
+bun run build   # production build
+bun run lint    # biome check
+bun run format  # biome format --write
+```
 
-## Learn More
+## What is included
 
-To learn more about Next.js, take a look at the following resources:
+The dashboard page (`src/app/dashboard/page.tsx`) has:
 
-- [Next.js Documentation](https://nextjs.org/docs) - learn about Next.js features and API.
-- [Learn Next.js](https://nextjs.org/learn) - an interactive Next.js tutorial.
+- A sidebar layout with navigation
+- Stats cards
+- A revenue chart
+- A user table
+- Light, dark, and palette theme switching
 
-You can check out [the Next.js GitHub repository](https://github.com/vercel/next.js) - your feedback and contributions are welcome!
+All shadcn/ui components live in `src/components/ui` and were added through the shadcn CLI.
 
-## Deploy on Vercel
+## Purpose
 
-The easiest way to deploy your Next.js app is to use the [Vercel Platform](https://vercel.com/new?utm_medium=default-template&filter=next.js&utm_source=create-next-app&utm_campaign=create-next-app-readme) from the creators of Next.js.
-
-Check out our [Next.js deployment documentation](https://nextjs.org/docs/app/building-your-application/deploying) for more details.
+This repo exists for learning only. It is a place to read the shadcn docs, copy patterns, break things, and see how the components fit together in a real page.
