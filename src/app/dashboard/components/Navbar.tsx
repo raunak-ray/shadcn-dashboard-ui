@@ -1,6 +1,7 @@
 import { SidebarTrigger } from "@/components/ui/sidebar";
-import ThemeToggle from "./ThemeToggle";
 import AvatarDropdown from "./AvatarDropdown";
+import PaletteSwitcher from "./PaletteSwitcher";
+import ThemeToggle from "./ThemeToggle";
 
 export function Navbar() {
   return (
@@ -8,6 +9,8 @@ export function Navbar() {
       {/* Collapsible icon */}
       <SidebarTrigger />
       <div className="flex gap-3">
+        {/* Color Palette */}
+        <PaletteSwitcher />
         {/* Theme Toggle */}
         <ThemeToggle />
         {/* Avatar */}

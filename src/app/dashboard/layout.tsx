@@ -15,7 +15,7 @@ export default async function DashboardLayout({
   return (
     <SidebarProvider defaultOpen={defaultOpen} className="flex p-2">
       <AppSidebar />
-      <SidebarInset className="bg-primary-foreground rounded-md">
+      <SidebarInset className="bg-panel text-panel-foreground rounded-md">
         <Navbar />
         <main className="flex-1 py-0 px-4">{children}</main>
       </SidebarInset>

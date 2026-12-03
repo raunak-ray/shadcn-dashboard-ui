@@ -29,7 +29,7 @@ export default function Dashboard() {
   return (
     <div className="pb-8">
       <h1 className="font-semibold tracking-wider text-primary">Dashboard</h1>
-      <p className="font-normal text-primary/60">Overview Of the workspace.</p>
+      <p className="font-normal text-muted-foreground">Overview Of the workspace.</p>
 
       <div className="mt-2 grid grid-cols-1 md:grid-cols-2 gap-4">
         {STATS.map((stat) => (

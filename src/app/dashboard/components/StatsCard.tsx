@@ -25,7 +25,7 @@ export default function StatsCard({
       <CardContent className="-mt-2">
         <div>
           <h2 className="text-xl mb-2">{stat.value}</h2>
-          <p className="font-normal text-primary/60 text-sm">{stat.subtitle}</p>
+          <p className="font-normal text-muted-foreground text-sm">{stat.subtitle}</p>
         </div>
       </CardContent>
     </Card>

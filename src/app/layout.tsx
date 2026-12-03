@@ -27,6 +27,11 @@ export default function RootLayout({ children }: LayoutProps<"/">) {
       className={`${geistSans.variable}
         ${geistMono.variable} h-full antialiased`}
     >
+      <head>
+        <script>
+          {`(function(){try{var p=localStorage.getItem("dashboard-palette");if(p&&["blue","violet","emerald","rose","amber","teal","orange","fuchsia","indigo","slate"].indexOf(p)!==-1){document.documentElement.dataset.palette=p}}catch(e){}})()`}
+        </script>
+      </head>
       <body className="min-h-full flex flex-col">
         <ThemeProvider
           attribute={"class"}
