@@ -27,9 +27,9 @@ export default function AppSidebar() {
       <SidebarContent className="px-2 py-2">
         <SidebarNavigation />
       </SidebarContent>
-      <SidebarFooter className="group-data-[collapsible=icon]:hidden">
+      {/*<SidebarFooter className="group-data-[collapsible=icon]:hidden">
         Footer
-      </SidebarFooter>
+      </SidebarFooter>*/}
     </Sidebar>
   );
 }
