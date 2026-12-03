@@ -13,11 +13,11 @@ export default async function DashboardLayout({
   const defaultOpen = cookieStore.get("sidebar_state")?.value !== "false";
 
   return (
-    <SidebarProvider defaultOpen={defaultOpen}>
+    <SidebarProvider defaultOpen={defaultOpen} className="flex p-2">
       <AppSidebar />
-      <SidebarInset>
+      <SidebarInset className="bg-primary-foreground rounded-md">
         <Navbar />
-        <main className="flex-1 p-4">{children}</main>
+        <main className="flex-1 py-0 px-4">{children}</main>
       </SidebarInset>
     </SidebarProvider>
   );
