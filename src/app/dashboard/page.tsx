@@ -1,6 +1,6 @@
 import { Activity, DollarSign, ShoppingCart, Users } from "lucide-react";
-import StatsCard from "./components/StatsCard";
 import { RevenueChart } from "./components/RevenueChart";
+import StatsCard from "./components/StatsCard";
 import UserTable from "./components/UserTable";
 
 const STATS = [
@@ -29,7 +29,9 @@ export default function Dashboard() {
   return (
     <div className="pb-8">
       <h1 className="font-semibold tracking-wider text-primary">Dashboard</h1>
-      <p className="font-normal text-muted-foreground">Overview Of the workspace.</p>
+      <p className="font-normal text-muted-foreground">
+        Overview Of the workspace.
+      </p>
 
       <div className="mt-2 grid grid-cols-1 md:grid-cols-2 gap-4">
         {STATS.map((stat) => (
